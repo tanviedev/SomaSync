@@ -1,0 +1,5 @@
+# PRO-ACT patient-level data must not be redistributed
+data/proact_data/
+data/proact_final/
+data/**/*.csv
+data/**/*.zip
